@@ -2,10 +2,37 @@
   "date": "2026-12-02",
   "date_fr": "Mercredi 2 décembre 2026",
   "articles": {
-    "mj_eu": null,
-    "wrap": null,
+    "mj_eu": {
+      "url": "https://features.financialjuice.com/2026/12/02/morning-juice-europe-session-prep-700/",
+      "date": "2026-12-02",
+      "title": "Morning Juice – Europe Session Prep",
+      "summary": "• Le yen s'affaiblit au-delà du seuil surveillé de 160 pour un dollar, alertant les traders sur une possible intervention des autorités japonaises.\n• L'économie australienne progresse moins que prévu au dernier trimestre en raison de la hausse des importations et des hausses de taux de la RBA.\n• Jensen Huang, CEO de Nvidia, admet sous serment que des puces IA ont été détournées vers la Chine, inversant des années de démentis.\n• Les autorités américaines intensifient leur surveillance contre la contrebande de puces avancées vers la Chine et envoient des assignations à Nvidia.\n• Les cours du pétrole se stabilisent après leur plus forte hausse en plus de deux mois, soutenus par la recrudescence des attaques de navires dans le Golfe Persique."
+    },
+    "wrap": {
+      "url": "https://features.financialjuice.com/2026/12/01/ai-revival-lifts-stocks-as-treasury-yields-climb-us-market-wrap/",
+      "date": "2026-12-01",
+      "title": "AI Revival Lifts Stocks as Treasury Yields Climb – US Market Wrap",
+      "summary": "• Le rebond des actions se prolonge pour une troisième séance consécutive, soutenu par l'enthousiasme renouvelé pour le secteur de l'intelligence artificielle.\n• Le Nasdaq 100 à forte composante technologique progresse de 1,7 %, tandis que Nvidia gagne 2,8 % grâce à des rumeurs d'implication de l'État américain.\n• Lors de l'événement GTC, Nvidia dévoile une version redessinée de son serveur IA pour l'espace et annonce une production à Houston avec Foxconn.\n• La directrice financière Colette Kress indique que la dynamique des affaires reste robuste et minimise l'impact des restrictions strictes sur les exportations.\n• Le rebond boursier fait reculer les Treasuries, poussant les rendements du 10 ans au-dessus de 5 % sur fond de craintes de hausses de taux de la Fed."
+    },
     "mj_us": null
   },
-  "dockets": [],
-  "generated_at": "2026-12-02T04:20:10+01:00"
+  "dockets": [
+    {
+      "time_et": "02:30",
+      "time_cet": "08:30",
+      "cur": "CHF",
+      "title": "Swiss CPI",
+      "forecast": "1.4%",
+      "previous": "1.5%"
+    },
+    {
+      "time_et": "05:00",
+      "time_cet": "11:00",
+      "cur": "EUR",
+      "title": "Eurozone Unemployment Rate",
+      "forecast": "6.5%",
+      "previous": "6.5%"
+    }
+  ],
+  "generated_at": "2026-12-02T12:38:27+01:00"
 }
