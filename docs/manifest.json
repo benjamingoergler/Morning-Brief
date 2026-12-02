@@ -1,6 +1,10 @@
 {
-  "today": "2026-11-05",
+  "today": "2026-12-02",
   "days": [
+    {
+      "date": "2026-12-02",
+      "headline": "(brief sans US wrap)"
+    },
     {
       "date": "2026-11-05",
       "headline": "Stocks and Bonds Rally After US Election as Oil Prices Slide – US Market Wrap"
