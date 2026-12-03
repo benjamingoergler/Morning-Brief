@@ -2,15 +2,58 @@
   "date": "2026-12-03",
   "date_fr": "Jeudi 3 décembre 2026",
   "articles": {
-    "mj_eu": null,
+    "mj_eu": {
+      "url": "https://features.financialjuice.com/2026/12/03/morning-juice-europe-session-prep-701/",
+      "date": "2026-12-03",
+      "title": "Morning Juice – Europe Session Prep",
+      "summary": "• Oil held a two-day gain on concerns over an escalation in clashes between the US and Iran over the Strait of Hormuz tensions.\n• The yen's slide past 160 per dollar is testing Japanese authorities' tolerance for further weakness ahead of the Federal Reserve decision.\n• Nvidia General Counsel Tim Teter's testimony contradicted parts of what CEO Jensen Huang said regarding compliance with US export controls.\n• Speakers at the Bloomberg Invest Tokyo event expressed a positive outlook for 2027 despite enduring a volatile year marked by war and inflation.\n• The Trump administration is leaving out IMF and World Bank heads from the upcoming Group of 20 summit in south Florida."
+    },
     "wrap": {
       "url": "https://features.financialjuice.com/2026/12/02/stocks-diverge-as-technology-weakness-fuels-gains-in-other-sectors-us-market-wrap/",
       "date": "2026-12-02",
       "title": "Stocks Diverge as Technology Weakness Fuels Gains in Other Sectors – US Market Wrap",
-      "summary": "• Wall Street traders shifted away from chipmakers toward a broader category of stocks, betting that a strong economy will continue to drive corporate earnings higher.\n• Nvidia CEO Jensen Huang admitted that his company’s AI chips were diverted into China, putting an end to a blistering run of AI wins.\n• Nvidia General Counsel Teter attended a closed-door briefing with US House lawmakers questioning the chipmaker's compliance with export controls.\n• Commerce Secretary Lutnick is scheduled to meet with senators on December 17th to discuss the ongoing Nvidia turmoil.\n• Despite weakness in the technology sector, the majority of companies within the S&P 500 finished the session higher.\n• Ahead of Friday’s payrolls report, economic data showed that US employers added jobs at a faster rate during November."
+      "summary": "• Wall Street traders drove a rotation away from chipmakers and toward a broader category of stocks, betting on strong corporate earnings.\n• Nvidia CEO Jensen Huang admitted that his company's AI chips were diverted into China, putting an end to a blistering run of AI wins.\n• Despite the weakness in the technology sector, the majority of S&P 500 companies rose during the session.\n• Nvidia General Counsel Teter attended a closed-door briefing with US House lawmakers questioning export controls compliance.\n• Ahead of Friday's payrolls report, data showed that US employers added jobs at a faster rate in November."
     },
-    "mj_us": null
+    "mj_us": {
+      "url": "https://features.financialjuice.com/2026/12/03/morning-juice-us-session-prep-3rd-december-2/",
+      "date": "2026-12-03",
+      "title": "Morning Juice – US Session Prep (3rd December)",
+      "summary": "• US Stocks struggled for direction as traders turned cautious ahead of congressional testimony by Nvidia Corp.'s Jensen Huang.\n• Japan's ability to defend the yen is coming under scrutiny as the currency slides deeper past 160 per dollar against the greenback.\n• Nvidia Corp. General Counsel Tim Teter's testimony contradicted parts of what CEO Jensen Huang stated about export controls compliance.\n• Anthropic PBC, Apple Inc. and other major tech companies backed a call by the US government to overhaul how encryption works."
+    }
   },
-  "dockets": [],
-  "generated_at": "2026-12-03T09:01:38+01:00"
+  "dockets": [
+    {
+      "time_et": "03:50",
+      "time_cet": "09:50",
+      "cur": "EUR",
+      "title": "French PMI’s",
+      "forecast": "46.6",
+      "previous": "46.6"
+    },
+    {
+      "time_et": "03:55",
+      "time_cet": "09:55",
+      "cur": "EUR",
+      "title": "German PMI’s",
+      "forecast": "54",
+      "previous": "54"
+    },
+    {
+      "time_et": "04:00",
+      "time_cet": "10:00",
+      "cur": "EUR",
+      "title": "Eurozone PMI’s",
+      "forecast": "51.2",
+      "previous": "51.2"
+    },
+    {
+      "time_et": "04:30",
+      "time_cet": "10:30",
+      "cur": "EUR",
+      "title": "French PMI’s",
+      "forecast": "52",
+      "previous": "52"
+    }
+  ],
+  "generated_at": "2026-12-03T16:42:09+01:00"
 }
