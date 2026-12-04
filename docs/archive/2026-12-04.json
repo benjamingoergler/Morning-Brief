@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "date_fr": "Vendredi 4 décembre 2026",
+  "articles": {
+    "mj_eu": {
+      "url": "https://features.financialjuice.com/2026/12/04/morning-juice-europe-session-prep-702/",
+      "date": "2026-12-04",
+      "title": "Morning Juice – Europe Session Prep",
+      "summary": "• President Donald Trump said he received a call from Federal Reserve Chairman Kevin Warsh praising the US economy.\n• Treasury Secretary Scott Bessent and Japanese Finance Minister Satsuki Katayama discussed foreign-exchange developments following the yen's latest decline against the US dollar.\n• China’s central bank is increasing year-end liquidity support to keep borrowing costs low amid slowing economic growth and weakening stocks.\n• Jensen Huang’s three hours of public testimony laid bare bipartisan frustration over Nvidia Corp.’s security practices and his leadership scrutiny.\n• Secretary of State Marco Rubio told NATO counterparts that Russia is not serious about negotiating a peace deal with Ukraine."
+    },
+    "wrap": {
+      "url": "https://features.financialjuice.com/2026/12/03/stocks-diverge-as-technology-weakness-fuels-gains-in-other-sectors-us-market-wrap/",
+      "date": "2026-12-03",
+      "title": "Stocks Diverge as Technology Weakness Fuels Gains in Other Sectors – US Market Wrap",
+      "summary": "• Volatility swept through Wall Street as Nvidia shares swung sharply and quantum computing warnings triggered a heavy selloff in cryptocurrencies.\n• The S&P 500 finished little changed at the close after staging a recovery from session lows while facing renewed pressure from the chipmaker.\n• Bitcoin sank to a two-year low following calls from US officials and major tech companies to strengthen cybersecurity defenses across the sector.\n• Jensen Huang’s three hours of public testimony exposed intense bipartisan frustration regarding Nvidia’s internal security practices and oversight.\n• Lawmakers questioned Huang regarding diverted chips to China and his relationship with an alleged Chinese spy during his corporate leadership.\n• Technology giants including Anthropic and Apple supported a US government call to overhaul current encryption systems against evolving AI threats."
+    },
+    "mj_us": {
+      "url": "https://features.financialjuice.com/2026/12/04/morning-juice-us-session-prep-4th-december/",
+      "date": "2026-12-04",
+      "title": "Morning Juice – US Session Prep (4th December)",
+      "summary": "• The US dollar was on track for its largest weekly gain during an ongoing six-week winning streak while Treasury yields declined.\n• US stock futures slipped as cautious traders awaited the upcoming release of the crucial US nonfarm payrolls employment report.\n• Markets focused heavily on the employment situation data alongside Canadian employment figures and the University of Michigan sentiment survey.\n• ECB officials Nagel and Emmanuel Moulin participated in a fireside chat discussing Europe’s economic outlook and monetary policy lessons."
+    }
+  },
+  "dockets": [
+    {
+      "time_et": "04:30",
+      "time_cet": "10:30",
+      "cur": "GBP",
+      "title": "UK Construction PMI",
+      "forecast": "44.3",
+      "previous": "43.6"
+    },
+    {
+      "time_et": "05:00",
+      "time_cet": "11:00",
+      "cur": "EUR",
+      "title": "Eurozone Retail Sales YoY",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    }
+  ],
+  "generated_at": "2026-12-04T16:13:24+01:00"
+}
