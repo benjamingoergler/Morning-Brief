@@ -6,19 +6,19 @@
       "url": "https://features.financialjuice.com/2026/12/08/morning-juice-europe-session-prep-704/",
       "date": "2026-12-08",
       "title": "Morning Juice – Europe Session Prep",
-      "summary": "• La banque centrale australienne maintient ses taux d'intérêt inchangés tout en soulignant une confiance fragilisée par la hausse des coûts d'emprunt et l'inflation.\n• L'économie japonaise se contracte plus fortement que prévu au troisième trimestre, pénalisée par des exportations plus faibles et un net recul des stocks.\n• L'excédent commercial de la Chine atteint 1,160000 milliard de dollars à fin novembre, Pékin s'appuyant massivement sur ses exportations pour soutenir sa croissance.\n• Donald Trump menace de déplacer des troupes américaines en Asie, en Europe et en Afrique et de couper l'aide à l'Ukraine.\n• Deux pétroliers liés à l'Iran subissent des attaques dans le golfe d'Oman, tandis que le brut prolonge son repli face à une offre résiliente.\n• Le calendrier économique met en avant la production industrielle allemande avec un consensus à 0,2 % sur un an et 0 % sur un mois."
+      "summary": "• La Reserve federale australienne maintient ses taux d'interet inchanges afin d'evaluer l'impact des mesures de resserrement sur l'economie et l'inflation.\n• Le moral des entreprises australiennes recule en novembre en raison de couts d'emprunt eleves, de l'incertitude mondiale et des pressions sur les prix.\n• L'economie japonaise se contracte plus fortement que prevu au troisieme trimestre, penalisee par des exportations plus faibles et les stocks.\n• L'excedent commercial de la Chine atteint 1,160 milliards de dollars sur les onze premiers mois, renforcant la dependance aux exportations.\n• Donald Trump menace de deplacer des troupes americaines et de reduire l'aide a l'Ukraine si le financement federal venait a expirer.\n• Le petre chute pour la quatrieme journee consecutive, les exportations persistantes du Golfe persique l'emportant sur les tensions geopolitiques."
     },
     "wrap": {
-      "url": "https://features.financialjuice.com/2026/12/04/stocks-slide-as-technology-concerns-and-weak-us-payrolls-data-weigh-on-sentiment-us-market-wrap/",
-      "date": "2026-12-04",
-      "title": "Stocks Slide as Technology Concerns and Weak US Payrolls Data Weigh on Sentiment – US Market Wrap",
-      "summary": "• Les actions américaines chutent lourdement en raison d'un emploi décevant et de craintes croissantes autour du secteur de l'intelligence artificielle.\n• Le NDX chute de 2,6 %, signant sa pire séance en deux semaines, tandis que le S&P 500 abandonne 1,5 % dans un marché très nerveux.\n• Les créations d'emplois non agricoles reculent de 6,000 en novembre, incitant les traders à réviser leurs anticipations sur la politique future de la Fed.\n• OpenAI déçoit sur ses objectifs de revenus et Nvidia reporte son dépôt 10-Q, provoquant une chute de 7,8 % pour le fabricant de puces.\n• Le Bitcoin plonge de près de 12 % pour atteindre son plus bas niveau depuis le début de l'année 2024 face à des risques technologiques.\n• Le Brent recule autour de 91 dollars le baril, alors que le rendement du 10-year Treasury fléchit sous la barre des 5 %."
+      "url": "https://features.financialjuice.com/2026/12/08/sp-500-rebounds-as-tech-volatility-keeps-traders-cautious-ahead-of-fed-decision-us-market-wrap/",
+      "date": "2026-12-08",
+      "title": "S&P 500 Rebounds as Tech Volatility Keeps Traders Cautious Ahead of Fed Decision – US Market Wrap",
+      "summary": "• La volatilite renouvelee sur les valeurs technologiques maintient la prudence des investisseurs avant la prochaine decision de politique monetaire de la Fed.\n• Le S&P 500 met fin a une serie de deux seances de baisse consecutives tandis que les prix des obligations reculent legerement.\n• L'action Nvidia oscille entre gains et pertes apres des accusations visant un individu detournant des serveurs americains vers la Chine.\n• La societe Anthropic introduit de nouvelles mesures de securite ciblant l'interdiction de l'intelligence artificielle sur les systemes cryptographiques.\n• Apple envisage de commercialiser une version robotisee de son appareil HomeView des l'annee prochaine pour accelerer dans le materiel d'intelligence artificielle."
     },
     "mj_us": {
       "url": "https://features.financialjuice.com/2026/12/08/morning-juice-us-session-prep-8th-december-2/",
       "date": "2026-12-08",
       "title": "Morning Juice – US Session Prep (8th December)",
-      "summary": "• Le dollar progresse de concert avec les futures sur actions américaines, tandis que les Treasuries reculent et que les cours du pétrole se stabilisent.\n• Nvidia se retrouve sous le feu des critiques après l'audition de son PDG Jensen Huang, interrogé à de multiples reprises par les législateurs.\n• La production industrielle allemande enregistre sa plus forte baisse en deux ans et demi, assombrissant le début du quatrième trimestre.\n• L'économie japonaise affiche une contraction plus forte que prévu au dernier trimestre, bien que les facteurs de faiblesse soient jugés temporaires.\n• Le calendrier intègre la balance commerciale américaine à -119,2 milliards de dollars et l'adjudication du 10-year Treasury américain.\n• Donald Trump participe dans l'après-midi à une réception de Noël, captant une partie de l'attention des marchés politiques et institutionnels."
+      "summary": "• Le dollar progresse de concert avec les contrats a terme sur actions americaines, tandis que les Tresors refluent et que le petrole se stabilise.\n• Le directeur juridique de Nvidia, Tim Teter, precise devant les legislATEURS l'acces du PDG Jensen Huang aux informations de l'entreprise.\n• La production industrielle allemande enregistre sa chute la plus marquee depuis deux ans et demi, assombrissant le debut de quatrieme trimestre.\n• L'economie japonaise affiche une contraction plus prononcee que prevu au trimestre precedent, sans toutefois modifier les perspectives de croissance sous-jacente.\n• Les marches preparent une serie de donnees economiques majeures comprenant la balance commerciale americaine et l'adjudication de titres a 10 ans.\n• Le President Donald Trump doit participer a une reception de Noel dans l'apres-midi selon l'agenda officiel prevu pour les evenements politiques."
     }
   },
   "dockets": [
@@ -27,9 +27,9 @@
       "time_cet": "08:00",
       "cur": "EUR",
       "title": "German Industrial Production",
-      "forecast": "YoY – Forecast: 0.2% | Prior: 0.4% | Range: 0.9% / -0.7%",
-      "previous": ""
+      "forecast": "0.2%",
+      "previous": "0.4%"
     }
   ],
-  "generated_at": "2026-12-08T19:56:37+01:00"
+  "generated_at": "2026-12-09T00:57:33+01:00"
 }
