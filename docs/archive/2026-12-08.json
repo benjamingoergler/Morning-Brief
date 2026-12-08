@@ -2,15 +2,34 @@
   "date": "2026-12-08",
   "date_fr": "Mardi 8 décembre 2026",
   "articles": {
-    "mj_eu": null,
+    "mj_eu": {
+      "url": "https://features.financialjuice.com/2026/12/08/morning-juice-europe-session-prep-704/",
+      "date": "2026-12-08",
+      "title": "Morning Juice – Europe Session Prep",
+      "summary": "• La banque centrale australienne maintient ses taux d'intérêt inchangés tout en soulignant une confiance fragilisée par la hausse des coûts d'emprunt et l'inflation.\n• L'économie japonaise se contracte plus fortement que prévu au troisième trimestre, pénalisée par des exportations plus faibles et un net recul des stocks.\n• L'excédent commercial de la Chine atteint 1,160000 milliard de dollars à fin novembre, Pékin s'appuyant massivement sur ses exportations pour soutenir sa croissance.\n• Donald Trump menace de déplacer des troupes américaines en Asie, en Europe et en Afrique et de couper l'aide à l'Ukraine.\n• Deux pétroliers liés à l'Iran subissent des attaques dans le golfe d'Oman, tandis que le brut prolonge son repli face à une offre résiliente.\n• Le calendrier économique met en avant la production industrielle allemande avec un consensus à 0,2 % sur un an et 0 % sur un mois."
+    },
     "wrap": {
       "url": "https://features.financialjuice.com/2026/12/04/stocks-slide-as-technology-concerns-and-weak-us-payrolls-data-weigh-on-sentiment-us-market-wrap/",
       "date": "2026-12-04",
       "title": "Stocks Slide as Technology Concerns and Weak US Payrolls Data Weigh on Sentiment – US Market Wrap",
-      "summary": "• Les actions américaines ont chuté en raison de données sur l'emploi inférieures aux attentes et de craintes accrues concernant le secteur de l'intelligence artificielle.\n• Le Nasdaq 100 Index a clôturé en baisse de 2,6%, soit sa plus forte baisse en deux semaines, tandis que le S&P 500 a reculé de 1,5%.\n• Le rendement des bons du Trésor à 10 ans est tombé autour de 5% alors que les traders réduisaient leurs paris sur de nouvelles hausses de taux de la Fed.\n• Les employeurs américains ont de manière inattendue supprimé des emplois en novembre avec une baisse des nonfarm payrolls de 6 000 selon le BLS.\n• L'action Nvidia a chuté de 7,8% vendredi et Oracle a baissé de 9,4% sur fond de préoccupations liées à l'exposition à OpenAI et au secteur tech.\n• Le Bitcoin a chuté de près de 12% atteignant son niveau le plus faible depuis début 2024, tandis que le Brent a glissé vers 91 dollars le baril."
+      "summary": "• Les actions américaines chutent lourdement en raison d'un emploi décevant et de craintes croissantes autour du secteur de l'intelligence artificielle.\n• Le NDX chute de 2,6 %, signant sa pire séance en deux semaines, tandis que le S&P 500 abandonne 1,5 % dans un marché très nerveux.\n• Les créations d'emplois non agricoles reculent de 6,000 en novembre, incitant les traders à réviser leurs anticipations sur la politique future de la Fed.\n• OpenAI déçoit sur ses objectifs de revenus et Nvidia reporte son dépôt 10-Q, provoquant une chute de 7,8 % pour le fabricant de puces.\n• Le Bitcoin plonge de près de 12 % pour atteindre son plus bas niveau depuis le début de l'année 2024 face à des risques technologiques.\n• Le Brent recule autour de 91 dollars le baril, alors que le rendement du 10-year Treasury fléchit sous la barre des 5 %."
     },
-    "mj_us": null
+    "mj_us": {
+      "url": "https://features.financialjuice.com/2026/12/08/morning-juice-us-session-prep-8th-december-2/",
+      "date": "2026-12-08",
+      "title": "Morning Juice – US Session Prep (8th December)",
+      "summary": "• Le dollar progresse de concert avec les futures sur actions américaines, tandis que les Treasuries reculent et que les cours du pétrole se stabilisent.\n• Nvidia se retrouve sous le feu des critiques après l'audition de son PDG Jensen Huang, interrogé à de multiples reprises par les législateurs.\n• La production industrielle allemande enregistre sa plus forte baisse en deux ans et demi, assombrissant le début du quatrième trimestre.\n• L'économie japonaise affiche une contraction plus forte que prévu au dernier trimestre, bien que les facteurs de faiblesse soient jugés temporaires.\n• Le calendrier intègre la balance commerciale américaine à -119,2 milliards de dollars et l'adjudication du 10-year Treasury américain.\n• Donald Trump participe dans l'après-midi à une réception de Noël, captant une partie de l'attention des marchés politiques et institutionnels."
+    }
   },
-  "dockets": [],
-  "generated_at": "2026-12-08T03:50:06+01:00"
+  "dockets": [
+    {
+      "time_et": "02:00",
+      "time_cet": "08:00",
+      "cur": "EUR",
+      "title": "German Industrial Production",
+      "forecast": "YoY – Forecast: 0.2% | Prior: 0.4% | Range: 0.9% / -0.7%",
+      "previous": ""
+    }
+  ],
+  "generated_at": "2026-12-08T19:56:37+01:00"
 }
