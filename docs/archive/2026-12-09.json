@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-09",
+  "date_fr": "Mercredi 9 décembre 2026",
+  "articles": {
+    "mj_eu": {
+      "url": "https://features.financialjuice.com/2026/12/09/morning-juice-europe-session-prep-705/",
+      "date": "2026-12-09",
+      "title": "Morning Juice – Europe Session Prep",
+      "summary": "• La banque centrale de Nouvelle-Zélande a relevé son taux directeur pour la troisième fois de l'année, signalant un durcissement supplémentaire pour freiner une inflation galopante.\n• L'inflation des producteurs en Chine a ralenti pour la première fois en quatre mois, montrant un possible apaisement de la flambée des coûts énergétiques.\n• Le président Donald Trump a vivement critiqué la Fed, réitérant sa demande d'abaisser les taux pour stimuler la croissance plutôt que de les augmenter.\n• Le département de la Justice américain a accusé un dirigeant chinois d'avoir tenté de détourner des serveurs informatiques dotés de puces Nvidia vers la Chine.\n• Le Congrès s'apprête à voter de nouveaux contrôles à l'exportation pour empêcher des sociétés comme Nvidia et ASML de vendre des puces d'IA à la Chine."
+    },
+    "wrap": {
+      "url": "https://features.financialjuice.com/2026/12/08/sp-500-rebounds-as-tech-volatility-keeps-traders-cautious-ahead-of-fed-decision-us-market-wrap/",
+      "date": "2026-12-08",
+      "title": "S&P 500 Rebounds as Tech Volatility Keeps Traders Cautious Ahead of Fed Decision – US Market Wrap",
+      "summary": "• La volatilité persistante sur les valeurs technologiques a poussé les investisseurs à la prudence avant la décision de la Fed, limitant les variations des actions.\n• Le S&P 500 a mis fin à une série de deux baisses consécutives, tandis que les prix des obligations ont globalement reflué au cours de la séance.\n• L'action Nvidia a oscillé entre gains et pertes après qu'un individu a été accusé d'avoir détourné des serveurs contenant des puces vers la Chine.\n• La société Anthropic a introduit de nouvelles mesures de sécurité pour interdire à ses modèles d'IA d'aider au piratage de systèmes cryptographiques.\n• Apple envisage de lancer l'année prochaine une version robotique de son appareil HomeView afin d'accélérer ses progrès dans le matériel dopé à l'IA."
+    },
+    "mj_us": {
+      "url": "https://features.financialjuice.com/2026/12/09/morning-juice-us-session-prep-9th-december-2/",
+      "date": "2026-12-09",
+      "title": "Morning Juice – US Session Prep (9th December)",
+      "summary": "• Le dollar a évolué dans une fourchette étroite face aux monnaies du G10 en attendant la décision de la Fed sur les taux d'intérêt.\n• Le supercycle de la mémoire alimenté par l'IA montre des signes d'essoufflement après la baisse du prix contractuel d'une puce mobile.\n• Une mise en accusation récemment décachetée par le département de la Justice renforce les craintes sur la contrebande de puces Nvidia vers la Chine.\n• Des milices houthis soutenues par l'Iran ont ciblé la Kingdom Tower à Riyad après de précédentes attaques contre des infrastructures saoudiennes."
+    }
+  },
+  "dockets": [
+    {
+      "time_et": "02:00",
+      "time_cet": "08:00",
+      "cur": "EUR",
+      "title": "German Trade\nBalance – Forecast: 17B | Prior: 15.6B | Range: 18.8B / 14.5B\nImports – Forecast: 0.3%% | Prior: 4.2% | Range: 2% / -2%\nExports – Forecast: 0.3% | Prior: 2% | Range: 3% / -1%",
+      "forecast": "17B",
+      "previous": "15.6B"
+    }
+  ],
+  "generated_at": "2026-12-09T22:31:34+01:00"
+}
