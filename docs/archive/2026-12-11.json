@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11",
+  "date_fr": "Vendredi 11 décembre 2026",
+  "articles": {
+    "mj_eu": {
+      "url": "https://features.financialjuice.com/2026/12/11/morning-juice-europe-session-prep-707/",
+      "date": "2026-12-11",
+      "title": "Morning Juice – Europe Session Prep",
+      "summary": "• Les responsables financiers japonais avertissent les spéculateurs après la glissade du yen vers ses plus bas niveaux estivaux.\n• Les actions asiatiques chutent lourdement en raison des inquiétudes sur le financement de l'IA et de la Fed.\n• Le gouvernement australien réduit ses dépenses de plus de 13 milliards de dollars pour contenir l'inflation et le déficit.\n• La Chine privilégie la prévention des risques économiques tout en maintenant son modèle axé sur la technologie.\n• Donald Trump annonce que les États-Unis prolongeront leur trêve commerciale avec la Chine pour éviter de nouvelles tensions."
+    },
+    "wrap": {
+      "url": "https://features.financialjuice.com/2026/12/10/tech-rout-rattles-wall-street-as-ai-funding-fears-meet-rising-rates-us-market-wrap/",
+      "date": "2026-12-10",
+      "title": "Tech Rout Rattles Wall Street as AI Funding Fears Meet Rising Rates – US Market Wrap",
+      "summary": "• Wall Street subit une forte correction sur les valeurs technologiques en raison d'inquiétudes sur le financement de l'IA.\n• Le S&P 500 et le Nasdaq 100 chutent d'environ 3% chacun tandis que Nvidia plonge de 5.5%.\n• L'indice CPI publié après la hausse des taux de la Fed ne parvient pas à rassurer les traders.\n• Les investisseurs se réfugient sur le marché obligataire tandis que le dollar atteint son plus haut niveau depuis avril 2025.\n• Le Bitcoin subit également des pertes notables dans un contexte de recherche de liquidité et de tensions sur les marchés."
+    },
+    "mj_us": null
+  },
+  "dockets": [
+    {
+      "time_et": "02:00",
+      "time_cet": "08:00",
+      "cur": "GBP",
+      "title": "UK GDP Estimate",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    },
+    {
+      "time_et": "02:00",
+      "time_cet": "08:00",
+      "cur": "GBP",
+      "title": "Manufacturing Production",
+      "forecast": "0.1%",
+      "previous": "0.7%"
+    },
+    {
+      "time_et": "02:00",
+      "time_cet": "08:00",
+      "cur": "GBP",
+      "title": "Industrial Production",
+      "forecast": "1.4%",
+      "previous": "3.1%"
+    },
+    {
+      "time_et": "04:00",
+      "time_cet": "10:00",
+      "cur": "USD",
+      "title": "IEA Monthly Oil Report",
+      "forecast": "",
+      "previous": ""
+    }
+  ],
+  "generated_at": "2026-12-11T07:27:13+01:00"
+}
