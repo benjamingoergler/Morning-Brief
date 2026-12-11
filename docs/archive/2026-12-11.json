@@ -6,15 +6,20 @@
       "url": "https://features.financialjuice.com/2026/12/11/morning-juice-europe-session-prep-707/",
       "date": "2026-12-11",
       "title": "Morning Juice – Europe Session Prep",
-      "summary": "• Les responsables financiers japonais avertissent les spéculateurs après la glissade du yen vers ses plus bas niveaux estivaux.\n• Les actions asiatiques chutent lourdement en raison des inquiétudes sur le financement de l'IA et de la Fed.\n• Le gouvernement australien réduit ses dépenses de plus de 13 milliards de dollars pour contenir l'inflation et le déficit.\n• La Chine privilégie la prévention des risques économiques tout en maintenant son modèle axé sur la technologie.\n• Donald Trump annonce que les États-Unis prolongeront leur trêve commerciale avec la Chine pour éviter de nouvelles tensions."
+      "summary": "• Les responsables du ministère des Finances japonais avertissent les spéculateurs après la glissade du yen vers son niveau le plus faible depuis l'été.\n• Les actions asiatiques chutent en raison des craintes sur le financement de l'IA et du resserrement potentiel de la Fed.\n• Le gouvernement australien va réduire ses dépenses de plus de 13 milliards de dollars australiens pour contenir l'inflation et faire face au ralentissement.\n• La Chine met l'accent sur la prévention des risques lors de sa réunion économique, ciblant l'emploi et la gouvernance de l'IA.\n• Donald Trump indique que les États-Unis prolongeront leur trêve commerciale avec la Chine, reportant les tensions sur les contrôles des terres rares."
     },
     "wrap": {
-      "url": "https://features.financialjuice.com/2026/12/10/tech-rout-rattles-wall-street-as-ai-funding-fears-meet-rising-rates-us-market-wrap/",
-      "date": "2026-12-10",
-      "title": "Tech Rout Rattles Wall Street as AI Funding Fears Meet Rising Rates – US Market Wrap",
-      "summary": "• Wall Street subit une forte correction sur les valeurs technologiques en raison d'inquiétudes sur le financement de l'IA.\n• Le S&P 500 et le Nasdaq 100 chutent d'environ 3% chacun tandis que Nvidia plonge de 5.5%.\n• L'indice CPI publié après la hausse des taux de la Fed ne parvient pas à rassurer les traders.\n• Les investisseurs se réfugient sur le marché obligataire tandis que le dollar atteint son plus haut niveau depuis avril 2025.\n• Le Bitcoin subit également des pertes notables dans un contexte de recherche de liquidité et de tensions sur les marchés."
+      "url": "https://features.financialjuice.com/2026/12/11/ai-rebound-and-oil-slide-lift-stocks-to-close-a-volatile-week-us-market-wrap/",
+      "date": "2026-12-11",
+      "title": "AI Rebound and Oil Slide Lift Stocks to Close a Volatile Week – US Market Wrap",
+      "summary": "• Les actions américaines terminent une semaine volatile en hausse grâce à un rebond des valeurs technologiques liées à l'IA et une baisse du pétrole.\n• Le Nasdaq 100 mène les indices majeurs avec un gain de 1,3% tandis que le S&P 500 progresse de 0,3% et Nvidia gagne 1,4%.\n• La hausse des taux de la Fed et le risque de resserrement ont accentué les inquiétudes sur le coût du financement de l'intelligence artificielle.\n• Les prix du pétrole chutent à leur plus bas niveau depuis août, apaisant les craintes d'inflation et faisant baisser les rendements obligataires à 10 ans.\n• Le dollar s'affaiblit au cours de la séance mais enregistre tout de même sa plus longue série de gains hebdomadaires depuis novembre 2024."
     },
-    "mj_us": null
+    "mj_us": {
+      "url": "https://features.financialjuice.com/2026/12/11/morning-juice-us-session-prep-11th-december-2/",
+      "date": "2026-12-11",
+      "title": "Morning Juice – US Session Prep (11th December)",
+      "summary": "• La chute des actions technologiques s'atténue vendredi, offrant un répit aux titres liés à l'IA après une semaine dominée par les inquiétudes de financement.\n• Les contrats futures du Nasdaq 100 progressent après avoir effacé une perte de 1,5% et Nvidia se stabilise dans les échanges de pré-séance.\n• Le Brent chute brièvement sous les 85 dollars le baril pour la première fois depuis août en raison de volumes de brut records en provenance du Golfe persique.\n• Le dollar recule de 0,5% par rapport à son sommet annuel, l'or progresse et les bons du Trésor à court terme prolongent leur mouvement de hausse.\n• La volatilité de la semaine s'explique par la hausse des taux de la Fed et les craintes sur le coût du financement des investissements dans l'IA."
+    }
   },
   "dockets": [
     {
@@ -50,5 +55,5 @@
       "previous": ""
     }
   ],
-  "generated_at": "2026-12-11T07:27:13+01:00"
+  "generated_at": "2026-12-12T00:49:48+01:00"
 }
