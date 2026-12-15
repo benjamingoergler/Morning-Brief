@@ -2,15 +2,37 @@
   "date": "2026-12-15",
   "date_fr": "Mardi 15 décembre 2026",
   "articles": {
-    "mj_eu": null,
+    "mj_eu": {
+      "url": "https://features.financialjuice.com/2026/12/15/morning-juice-europe-session-prep-709/",
+      "date": "2026-12-15",
+      "title": "Morning Juice – Europe Session Prep",
+      "summary": "• L’économie chinoise a déçu avec une décélération inattendue de la production industrielle, signalant que le boom des exportations ne soutient pas suffisamment les usines.\n• Oracle a publié des ventes de cloud trimestrielles qui ont plus que doublé grâce à la forte demande pour l'intelligence artificielle, rassurant les investisseurs.\n• Le pétrole est resté proche d'un plus bas de quatre mois alors que les attaques persistantes dans le détroit d'Ormuz accentuent les incertitudes sur l'offre.\n• La banque centrale australienne a vendu environ 36 tonnes d'or et s'est séparée de ses dollars canadiens, selon un discours d'Assistant Governor Christopher Kent.\n• La Chine a annoncé un plan de réforme de la taxe sur la consommation pour inciter les autorités locales à stimuler les dépenses des ménages et accroître leurs revenus.\n• Le ministre John Healey discute avec les alliés de l'OTAN pour inclure l'investissement privé dans l'objectif de défense fixé à 3.5% du PIB d'ici 2035."
+    },
     "wrap": {
       "url": "https://features.financialjuice.com/2026/12/14/with-an-emphasis-on-the-oracle-report-stocks-close-the-day-lower-us-market-wrap/",
       "date": "2026-12-14",
       "title": "With an emphasis on the Oracle report, stocks close the day lower – US Market Wrap",
-      "summary": "• US stocks fell on Monday as investors anticipated Oracle’s earnings and additional inflation data, with both the S&P 500 and the Nasdaq 100 ending the session more than 1% lower.\n• Equity indexes are currently in correction territory after having entered one late last month, while the dollar advanced and Treasuries rallied across the board.\n• The 30-year bond yield fell to 5.24%, marking its lowest closing level since late August as market participants sought safe-haven assets.\n• Oracle reported cloud growth after the cash-trading session that exceeded analysts’ expectations, indicating successful delivery on massive data center projects for customers like OpenAI, pushing shares up 4% in extended trading.\n• Fed’s Musalem stated in a CNBC interview on Monday that more interest rate increases are needed to return inflation to the central bank’s target.\n• The London Metal Exchange will impose stricter controls starting Tuesday to limit the short-term impact of a historic squeeze in the aluminum market, marking its third intervention."
+      "summary": "• Les actions américaines ont chuté lundi, le S&P 500 et le Nasdaq 100 reculant de plus de 1% après une entame de séance haussière.\n• Les indices boursiers se trouvent actuellement en territoire de correction après y être entrés le mois dernier dans un climat d'attentisme inflationniste.\n• Le dollar a progressé tandis que les Treasuries ont connu un rallye, le rendement du 30 ans chutant à 5.24%, son plus bas niveau depuis août.\n• Oracle a dépassé les attentes avec sa croissance cloud portée par l'intelligence artificielle pour des clients comme OpenAI, faisant bondir le titre de 4% en after-hours.\n• Le responsable de la Fed Musalem a déclaré lors d'une interview sur CNBC que de nouvelles hausses des taux d'intérêt étaient nécessaires pour ramener l'inflation vers l'objectif.\n• Le London Metal Exchange va imposer des contrôles plus stricts dès mardi pour limiter l'impact à court terme du resserrement historique sur le marché de l'aluminium."
     },
     "mj_us": null
   },
-  "dockets": [],
-  "generated_at": "2026-12-15T03:27:18+01:00"
+  "dockets": [
+    {
+      "time_et": "02:00",
+      "time_cet": "08:00",
+      "cur": "GBP",
+      "title": "UK Employment",
+      "forecast": "-10k",
+      "previous": "-34k"
+    },
+    {
+      "time_et": "05:00",
+      "time_cet": "11:00",
+      "cur": "EUR",
+      "title": "German ZEW",
+      "forecast": "31.0",
+      "previous": "35.6"
+    }
+  ],
+  "generated_at": "2026-12-15T11:38:31+01:00"
 }
