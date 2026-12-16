@@ -6,19 +6,19 @@
       "url": "https://features.financialjuice.com/2026/12/16/morning-juice-europe-session-prep-710/",
       "date": "2026-12-16",
       "title": "Morning Juice – Europe Session Prep",
-      "summary": "• John Williams a déclaré que la Fed devra relever davantage ses taux d'intérêt pour contrer une inflation jugée trop élevée.\n• Les actions asiatiques ont accentué leur repli dans un contexte d'inquiétudes persistantes concernant les coûts de l'intelligence artificielle.\n• Le pétrole s'est stabilisé près de son plus bas niveau sur quatre mois en raison d'exportations du golfe Persique restant intactes.\n• Le PDG de Nvidia, Huang, a divulgué de nouvelles relations lors d'une audition à huis clos selon le New York Times.\n• Tiff Macklem a averti que les financements complexes de l'intelligence artificielle pourraient amplifier une correction du secteur technologique."
+      "summary": "• Le président de la Federal Reserve Bank of New York, John Williams, a déclaré que la banque centrale américaine devra relever encore ses taux d'intérêt.\n• La baisse des marchés actions asiatiques s'est accentuée face aux craintes sur les hausses de taux de la Federal Reserve et les coûts des infrastructures IA.\n• Le pétrole s'est stabilisé près d'un plus bas de quatre mois, les exportations du golfe Persique restant intactes malgré les attaques de tankers.\n• Le directeur général de Nvidia, Huang, a révélé de nouvelles liaisons avec des ressortissants étrangers lors d'une audition à huis clos au Congrès.\n• Le gouverneur de la Bank of Canada, Tiff Macklem, a averti que les financements complexes de l'IA pourraient amplifier une correction du secteur tech."
     },
     "wrap": {
-      "url": "https://features.financialjuice.com/2026/12/15/us-stocks-extend-losses-as-persistent-inflation-fuels-fed-rate-hike-concerns-us-market-wrap/",
-      "date": "2026-12-15",
-      "title": "US Stocks Extend Losses as Persistent Inflation Fuels Fed Rate-Hike Concerns – US Market Wrap",
-      "summary": "• Les actions américaines ont chuté alors que les investisseurs redoutent de nouvelles hausses de taux d'intérêt de la part de la Fed.\n• Le S&P 500 et le Nasdaq 100 ont reculé respectivement de 1,3% et 0,9% lors d'une deuxième séance consécutive de baisse.\n• Le rendement du Treasury à 10 ans est resté stable autour de 4,84% sur fond de tensions inflationnistes persistantes.\n• Les données publiées ont montré que les pressions sur les prix sont restées élevées le mois dernier malgré la baisse de l'énergie.\n• Les déclarations de John Williams ont confirmé que l'économie américaine continue de se renforcer tandis que l'inflation demeure problématique."
+      "url": "https://features.financialjuice.com/2026/12/16/tech-rally-lifts-stocks-as-ai-optimism-returns-us-market-wrap/",
+      "date": "2026-12-16",
+      "title": "Tech Rally Lifts Stocks as AI Optimism Returns – US Market Wrap",
+      "summary": "• Les actions technologiques ont soutenu la hausse des marchés actions américains ce mercredi, restaurant la confiance après deux séances de baisse consécutives.\n• Le S&P 500 a progressé de plus de 1% et le Nasdaq 100 a bondi de 2%, enregistrant leurs plus forts gains en près de trois semaines.\n• Le rallye boursier a été soutenu par les performances solides de Nvidia, Micron Technology, Advanced Micro Devices et Broadcom.\n• Les rendements des Treasuries ont reculé, portant le rendement du 10-year américain à 4.89% tandis que le dollar s'est renforcé.\n• Les investisseurs ont ignoré les résistances de certaines banques face au projet de crédit d'OpenAI et attendent les résultats de Micron jeudi."
     },
     "mj_us": {
       "url": "https://features.financialjuice.com/2026/12/16/morning-juice-us-session-prep-16th-december/",
       "date": "2026-12-16",
       "title": "Morning Juice – US Session Prep (16th December)",
-      "summary": "• Les rendements des US Treasuries ont progressé, tirés par les maturités les plus longues avant la publication de données économiques clés.\n• Les marchés évaluent la probabilité de deux hausses de taux d'intérêt supplémentaires de la part de la Fed d'ici la fin du mois de juin.\n• Le rendement du 10 ans a gagné un point de base à 4,84% et le dollar a atteint son plus haut niveau depuis avril 2025.\n• Les contrats à terme sur actions technologiques américaines ont progressé pour tenter de se redresser après deux séances de fortes baisses.\n• Les actions liées à l'intelligence artificielle ont progressé dans les échanges nocturnes suite à des commentaires d'analystes sur la demande de puces."
+      "summary": "• Les rendements des US Treasury ont augmenté, portés par les maturités les plus longues, alors que les traders analysaient les données de ventes au détail et de production industrielle.\n• Michelle Bowman, vice-chair of the Federal Reserve for Supervision, doit prononcer un discours très attendu sur la politique monétaire et la régulation.\n• Les marchés de swaps intègrent désormais dans leurs prix deux hausses de taux d'intérêt supplémentaires d'ici la fin du mois de juin.\n• Le rendement du Treasury à 10 ans a progressé d'un point de base pour s'établir à 4.84% et le dollar a atteint son plus haut niveau depuis avril 2025.\n• Les actions liées à l'intelligence artificielle ont progressé dans les échanges overnight aux États-Unis, soutenues par des commentaires d'analystes optimistes sur la demande de puces."
     }
   },
   "dockets": [
@@ -28,7 +28,7 @@
       "cur": "GBP",
       "title": "UK CPI",
       "forecast": "YoY – 3.7%",
-      "previous": "3.6%"
+      "previous": "YoY – 3.6%"
     },
     {
       "time_et": "02:00",
@@ -36,7 +36,7 @@
       "cur": "GBP",
       "title": "UK PPI",
       "forecast": "Output MoM – -0.1%",
-      "previous": "0.4%"
+      "previous": "Output MoM – 0.4%"
     },
     {
       "time_et": "03:15",
@@ -44,7 +44,7 @@
       "cur": "EUR",
       "title": "French PMI’s",
       "forecast": "Services – 48.1",
-      "previous": "47.7"
+      "previous": "Services – 47.7"
     },
     {
       "time_et": "03:30",
@@ -52,7 +52,7 @@
       "cur": "EUR",
       "title": "German PMI’s",
       "forecast": "Services – 54.5",
-      "previous": "55.1"
+      "previous": "Services – 55.1"
     },
     {
       "time_et": "04:00",
@@ -60,7 +60,7 @@
       "cur": "EUR",
       "title": "Eurozone PMI’s",
       "forecast": "Services – 51.6",
-      "previous": "51.4"
+      "previous": "Services – 51.4"
     },
     {
       "time_et": "04:30",
@@ -68,8 +68,8 @@
       "cur": "GBP",
       "title": "UK PMI’s",
       "forecast": "Services – 53.0",
-      "previous": "53.3"
+      "previous": "Services – 53.3"
     }
   ],
-  "generated_at": "2026-12-16T18:29:10+01:00"
+  "generated_at": "2026-12-16T22:34:10+01:00"
 }
