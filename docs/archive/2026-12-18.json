@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-18",
+  "date_fr": "Vendredi 18 décembre 2026",
+  "articles": {
+    "mj_eu": {
+      "url": "https://features.financialjuice.com/2026/12/18/morning-juice-europe-session-prep-712/",
+      "date": "2026-12-18",
+      "title": "Morning Juice – Europe Session Prep",
+      "summary": "• La Bank of Japan a relevé son taux directeur à 7 voix contre 2, marquant sa troisième hausse de 2026 pour stabiliser l'inflation.\n• L'inflation de base au Japon a accéléré pour atteindre son rythme le plus rapide en un an en raison de la hausse des coûts de l'électricité.\n• Le yen s'est renforcé face au dollar pendant la nuit, maintenant les traders sur le qui-vive face au risque d'intervention sur les devises.\n• Le pétrole a conservé sa plus forte hausse sur deux jours en plus de trois mois en raison des menaces d'attaques au Moyen-Orient.\n• Les déclarations du secrétaire au Commerce Howard Lutnick concernant des puces Nvidia en Chine ont accentué les tensions au sein du cabinet de Donald Trump."
+    },
+    "wrap": {
+      "url": "https://features.financialjuice.com/2026/12/16/tech-rally-lifts-stocks-as-ai-optimism-returns-us-market-wrap/",
+      "date": "2026-12-16",
+      "title": "Tech Rally Lifts Stocks as AI Optimism Returns – US Market Wrap",
+      "summary": "• Les actions technologiques ont propulsé les actions américaines à la hausse mercredi, restaurant la confiance dans le secteur de l'IA après deux séances de baisse.\n• Le S&P 500 a progressé de plus de 1%, tandis que le Nasdaq 100 a bondi de 2%, enregistrant leurs plus forts gains en trois semaines.\n• Le rebond a été soutenu par les performances notables de Nvidia, Micron Technology, Advanced Micro Devices et des fabricants de semi-conducteurs Broadcom.\n• Les emprunts d'État ont reculé, poussant le rendement du Trésor américain à 10 ans à la hausse pour s'établir à 4.89%.\n• Les investisseurs ont ignoré les résistances bancaires concernant les demandes de crédit d'OpenAI avant son introduction en bourse prévue prochainement."
+    },
+    "mj_us": {
+      "url": "https://features.financialjuice.com/2026/12/18/morning-juice-us-session-prep-18th-december-2/",
+      "date": "2026-12-18",
+      "title": "Morning Juice – US Session Prep (18th December)",
+      "summary": "• Les Treasuries ont progressé tandis que les actions américaines s'apprêtaient à reperdre une partie de leurs récents gains enregistrés lors des séances précédentes.\n• Les obligations américaines avaient chuté fortement pendant deux jours consécutifs, ramenant le rendement du 10 ans à proximité du seuil des 5%.\n• La Bank of Japan a relevé son taux directeur au niveau le plus haut depuis 1995 vendredi, sans provoquer de hausse du yen.\n• Le titre Micron a chuté dans les échanges post-marché après la publication de prévisions de ventes jugées décevantes par certains investisseurs.\n• Le marché a évalué les retombées financières réelles et les perspectives de dépenses massives en intelligence artificielle par les géants technologiques."
+    }
+  },
+  "dockets": [
+    {
+      "time_et": "02:00",
+      "time_cet": "08:00",
+      "cur": "GBP",
+      "title": "UK Retail Sales",
+      "forecast": "2.4%",
+      "previous": "2.3%"
+    },
+    {
+      "time_et": "02:00",
+      "time_cet": "08:00",
+      "cur": "EUR",
+      "title": "German PPI",
+      "forecast": "8.1%",
+      "previous": "8.1%"
+    }
+  ],
+  "generated_at": "2026-12-18T19:01:16+01:00"
+}
