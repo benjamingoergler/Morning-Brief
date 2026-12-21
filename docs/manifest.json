@@ -1,6 +1,10 @@
 {
-  "today": "2026-12-18",
+  "today": "2026-12-21",
   "days": [
+    {
+      "date": "2026-12-21",
+      "headline": "(brief sans US wrap)"
+    },
     {
       "date": "2026-12-18",
       "headline": "Tech Rally Lifts Stocks as AI Optimism Returns – US Market Wrap"
