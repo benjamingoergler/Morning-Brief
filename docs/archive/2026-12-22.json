@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-22",
+  "date_fr": "Mardi 22 décembre 2026",
+  "articles": {
+    "mj_eu": {
+      "url": "https://features.financialjuice.com/2026/12/22/morning-juice-europe-session-prep-714/",
+      "date": "2026-12-22",
+      "title": "Morning Juice – Europe Session Prep",
+      "summary": "• Le Congrès a voté des restrictions plus strictes sur l'accès de la Chine aux puces d'intelligence artificielle et aux équipements de fabrication avancés, soumis à Donald Trump.\n• Cette mesure représente une escalade majeure des contrôles à l'exportation des US, faisant craindre des mesures de rétorsion de la part de Pékin.\n• La banque centrale australienne a maintenu ses taux d'intérêt lors de sa réunion de décembre afin d'évaluer l'impact du resserrement antérieur sur l'économie.\n• La gouverneure Anna Breman a souligné que la faiblesse de la devise néo-zélandaise, au plus bas depuis 17 ans, complique la lutte contre l'inflation."
+    },
+    "wrap": {
+      "url": "https://features.financialjuice.com/2026/12/21/megacap-tech-powers-sp-500-to-strongest-four-day-run-since-april-2025-us-market-wrap/",
+      "date": "2026-12-21",
+      "title": "Megacap Tech Powers S&P 500 to Strongest Four-Day Run Since April 2025 – US Market Wrap",
+      "summary": "• Les actions US ont prolongé leur hausse, les plus grandes entreprises technologiques offrant au S&P 500 son meilleur rallye sur quatre jours depuis avril 2025.\n• Alphabet Inc. a été la plus performante parmi les megacaps, tandis qu'Anthropic PBC, récemment intégrée au Nasdaq 100, a clôturé en baisse.\n• La volatilité s'est apaisée après une période de correction sur les actions alimentée par des doutes sur les investissements dans l'intelligence artificielle.\n• Le rendement des obligations du Trésor à 10 ans a progressé au-dessus de 5% et le dollar s'est affaibli dans un contexte de moindre appétit pour les actifs refuges.\n• Bitcoin a peu bénéficié de la demande accrue pour les actifs risqués, alors que le pétrole a conservé les gains engrangés la semaine précédente."
+    },
+    "mj_us": {
+      "url": "https://features.financialjuice.com/2026/12/22/morning-juice-us-session-prep-22nd-december-2/",
+      "date": "2026-12-22",
+      "title": "Morning Juice – US Session Prep (22nd December)",
+      "summary": "• Les futures sur actions US ont reculé, pénalisés par un selloff mondial sur les valeurs de puces interrompant la tentative de rallye de fin d'année.\n• Les futures du Nasdaq 100 ont chuté de 1.2% et le S&P 500 a perdu 0.4%, plombés notamment par le recul de Nvidia de 5.2% en pre-market.\n• La pression fait suite à l'adoption par le Congrès d'une législation restreignant davantage l'accès de la Chine aux puces AI et équipements de fabrication.\n• Le pétrole a prolongé sa hausse, le Brent se négociant juste sous les 92 dollars le baril en raison des tensions au Moyen-Orient et des craintes d'inflation.\n• Le rendement du Trésor à 10 ans s'est maintenu au-dessus du seuil de 5% tandis que le dollar est resté globalement stable."
+    }
+  },
+  "dockets": [
+    {
+      "time_et": "02:00",
+      "time_cet": "08:00",
+      "cur": "GBP",
+      "title": "UK GDP",
+      "forecast": "QoQ: 0.7%, YoY: 1.9%",
+      "previous": "QoQ: 0.7%, YoY: 1.9%"
+    }
+  ],
+  "generated_at": "2026-12-22T15:32:05+01:00"
+}
