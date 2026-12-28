@@ -1,6 +1,10 @@
 {
-  "today": "2026-12-25",
+  "today": "2026-12-28",
   "days": [
+    {
+      "date": "2026-12-28",
+      "headline": "(brief sans US wrap)"
+    },
     {
       "date": "2026-12-25",
       "headline": "Tech Leads Stocks Higher as US and China Extend Trade Truce – US Market Wrap"
