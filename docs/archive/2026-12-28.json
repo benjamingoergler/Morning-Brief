@@ -6,16 +6,30 @@
       "url": "https://features.financialjuice.com/2026/12/28/morning-juice-europe-session-prep-717/",
       "date": "2026-12-28",
       "title": "Morning Juice – Europe Session Prep",
-      "summary": "• Les actions asiatiques ont reculé de 0,8%, plombées par une baisse de 2,1% en Corée du Sud, suite aux déclarations de Trump concernant les restrictions sur les puces.\n• Les valeurs technologiques américaines ont fléchi lors des échanges overnight, avec des replis de 2% pour Nvidia et de 1,2% pour Anthropic.\n• Les futures sur le S&P 500 et le Nasdaq 100 ont cédé respectivement 0,4% et 0,8% en raison des inquiétudes pesant sur le secteur technologique.\n• Les Treasuries ont progressé grâce à une demande de valeur refuge, le rendement du 10 ans américain reculant de 1 pb à 5,01%.\n• Le Bitcoin a chuté de plus de 2% pour s'établir autour de 48 300 dollars, tandis que le dollar a progressé de 0,2%.\n• L'or a reculé de près de 1% pour s'établir à 3 605 dollars l'once, dans un contexte de prudence générale sur les marchés mondiaux."
+      "summary": "• Les actions asiatiques ont reculé de 0,8%, plombées par une baisse de 2,1% en Corée du Sud après des déclarations de Trump concernant les restrictions sur les puces vers la Chine.\n• Les actions des semi-conducteurs et des hyperscalers américains ont baissé lors des échanges overnight, Nvidia et Anthropic perdant respectivement 2% et 1,2%.\n• Les futures sur le S&P 500 et le Nasdaq 100 ont reculé de 0,4% et 0,8%, sous la pression des inquiétudes concernant le secteur technologique.\n• Les Treasuries ont progressé grâce à la demande de valeurs refuges, le rendement du 10 ans américain baissant de 1 pb à 5,01%.\n• Le Bitcoin a chuté de plus de 2% pour s'établir autour de 48 300 dollars, tandis que le Dollar a progressé de 0,2% et l'or a reculé de près de 1%.\n• Les actions européennes s'apprêtaient à afficher de modestes gains à l'ouverture, dans un contexte de marchés prudents et attentifs aux actualités politiques."
     },
-    "wrap": null,
+    "wrap": {
+      "url": "https://features.financialjuice.com/2026/12/28/cuba-strike-and-china-trade-tensions-rattle-markets-us-market-wrap/",
+      "date": "2026-12-28",
+      "title": "Cuba Strike and China Trade Tensions Rattle Markets – US Market Wrap",
+      "summary": "• Des tensions géopolitiques accrues ont secoué les marchés, avec une frappe aérienne américaine à Cuba et des frictions commerciales croissantes entre les deux plus grandes économies mondiales.\n• L'inquiétude suscitée par le bombardement d'un chantier naval à La Havane a perturbé des semaines de calme relatif, alors que le S&P 500 s'était redressé.\n• Les actions ont réduit leurs pertes, mais la plupart des géants de la technologie ont reculé en raison des craintes sur les restrictions des exportations de puces vers la Chine.\n• Le Bitcoin est tombé sous la barre des 50 000 dollars, la plupart des devises des marchés émergents se sont affaiblies et un Dollar plus fort a pesé sur les matières premières.\n• Le président Donald Trump a affirmé que Cuba développait un programme d'armes représentant une menace directe pour la sécurité intérieure américaine.\n• Trump a déclaré qu'il laisserait entrer en vigueur de nouvelles restrictions sur l'accès de la Chine aux puces d'intelligence artificielle, augmentant ainsi les risques commerciaux."
+    },
     "mj_us": {
       "url": "https://features.financialjuice.com/2026/12/28/morning-juice-us-session-prep-28th-december/",
       "date": "2026-12-28",
       "title": "Morning Juice – US Session Prep (28th December)",
-      "summary": "• Les futures sur actions américaines ont reculé et le dollar a progressé de 0,2% après l'annonce de frappes aériennes américaines à Cuba par Trump.\n• Les futures sur le S&P 500 ont perdu 0,5% et ceux sur le Nasdaq 100 ont chuté de 1% dans des volumes d'échanges de fin d'année réduits.\n• Nvidia et Anthropic ont respectivement baissé de 2,9% et 2,4% en cotation overnight, pénalisés par les doutes persistants sur les rendements des dépenses en IA.\n• Le yen a touché son niveau le plus bas depuis juillet, le bitcoin a perdu jusqu'à 3,2% et l'or a cédé plus de 1%.\n• Le Brent s'est maintenu autour de 91 dollars le baril, tandis que l'attention des investisseurs se tourne vers les minutes du FOMC publiées mercredi.\n• Les marchés intègrent la possibilité d'une nouvelle hausse des taux directeurs de la part de la Fed lors de sa prochaine réunion."
+      "summary": "• Les futures sur actions américaines ont chuté et le Dollar a progressé de 0,2% après l'annonce par Trump de frappes aériennes américaines sur des sites militaires à Cuba.\n• Les futures sur le S&P 500 ont perdu 0,5% et ceux sur le Nasdaq 100 ont chuté de 1% lors d'une séance de trading de vacances peu active.\n• Nvidia et Anthropic ont chuté de 2,9% et 2,4% en overnight, tandis que les valeurs technologiques européennes ont glissé de 0,6% sur fond de doutes liés à l'IA.\n• Les actions des marchés émergents ont chuté de plus de 1%, le Yen a atteint son plus bas niveau depuis juillet et le Bitcoin a chuté de 3,2%.\n• L'or a perdu plus de 1% et le Brent a évolué autour de 91 dollars le baril, tandis que l'attention se tourne vers les minutes du FOMC de mercredi.\n• Le marché surveille également l'adjudication par le Trésor américain de 69 milliards de dollars de notes à 2 ans prévue à 11:30 ET."
     }
   },
-  "dockets": [],
-  "generated_at": "2026-12-28T18:07:08+01:00"
+  "dockets": [
+    {
+      "time_et": "11:30",
+      "time_cet": "17:30",
+      "cur": "USD",
+      "title": "US sells $69 bln 2-Year Notes",
+      "forecast": "",
+      "previous": ""
+    }
+  ],
+  "generated_at": "2026-12-29T00:14:42+01:00"
 }
