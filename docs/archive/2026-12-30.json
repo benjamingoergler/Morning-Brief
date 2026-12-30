@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-30",
+  "date_fr": "Mercredi 30 décembre 2026",
+  "articles": {
+    "mj_eu": {
+      "url": "https://features.financialjuice.com/2026/12/30/morning-juice-europe-session-prep-719/",
+      "date": "2026-12-30",
+      "title": "Morning Juice – Europe Session Prep",
+      "summary": "• Les États-Unis se retrouvent isolés face à 31 nations lors d'une réunion du Conseil de sécurité de l'ONU concernant les frappes militaires de Donald Trump à Cuba.\n• Donald Trump évoque une possible implication de l'Iran dans la fourniture de nouvelles armes puissantes à Cuba après ces frappes.\n• Une cyberattaque ayant dérobé le code de modèles IA avancés chez Google alarme les dirigeants et fait craindre de nouvelles failles.\n• L'acceptation par Donald Trump des revendications territoriales chinoises sur Taiwan inquiètent vivement les officiels à Taipei.\n• Le dollar s'apprête à terminer sa meilleure année depuis 2024, soutenu par les anticipations d'une Fed belliqueuse et une forte croissance.\n• Les cours du pétrole reculent alors que les traders minimisent les attaques de navires et prennent acte de la hausse des stocks américains."
+    },
+    "wrap": {
+      "url": "https://features.financialjuice.com/2026/12/29/stocks-slide-as-ai-regulation-fears-trigger-tech-selloff-us-market-wrap/",
+      "date": "2026-12-29",
+      "title": "Stocks Slide as AI Regulation Fears Trigger Tech Selloff – US Market Wrap",
+      "summary": "• Les actions reculent en raison des craintes d'une régulation plus stricte des développeurs d'IA à la suite de menaces de cybersécurité.\n• Le S&P 500 enregistre un signal technique baissier de type \"death cross\" lors d'une séance de cotation particulièrement mince.\n• Alphabet chute lourdement après qu'un hacker ait pénétré les systèmes de Google pour voler du code des modèles Gemini.\n• Cinq PDG de la tech devront témoigner le 9 février devant une commission de la Chambre des représentants sur la sécurité de l'IA.\n• Le croisement baissier des moyennes mobiles à 50 et 200 jours sur le S&P 500 ravive les craintes de faiblesse future."
+    },
+    "mj_us": {
+      "url": "https://features.financialjuice.com/2026/12/30/morning-juice-us-session-prep-30th-december-2/",
+      "date": "2026-12-30",
+      "title": "Morning Juice – US Session Prep (30th December)",
+      "summary": "• Les rendements des US Treasuries et le dollar évoluent peu avant la publication du compte-rendu de la réunion de décembre de la Fed.\n• Les investisseurs recherchent des indices sur les taux d'intérêt et la position de la banque centrale face à l'inflation.\n• Le rendement du Treasury à 10 ans augmente d'un point de base pour s'établir à 5,08% dans une ambiance attentiste.\n• Le dollar conserve une trajectoire favorable vers sa plus forte performance annuelle depuis 2024 grâce à la robustesse économique.\n• La cyberattaque subie par Google sur le code de ses modèles d'IA continue de susciter de graves inquiétudes dans le secteur."
+    }
+  },
+  "dockets": [
+    {
+      "time_et": "14:00",
+      "time_cet": "20:00",
+      "cur": "USD",
+      "title": "FOMC Meeting Minutes for the December Meeting",
+      "forecast": "",
+      "previous": ""
+    }
+  ],
+  "generated_at": "2026-12-30T21:06:13+01:00"
+}
