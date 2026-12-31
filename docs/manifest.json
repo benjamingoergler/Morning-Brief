@@ -1,6 +1,10 @@
 {
-  "today": "2026-12-30",
+  "today": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-31",
+      "headline": "Stocks Fall as Tech Weakens and Fed Signals More Rate Hikes – US Market Wrap"
+    },
     {
       "date": "2026-12-30",
       "headline": "Stocks Slide as AI Regulation Fears Trigger Tech Selloff – US Market Wrap"
