@@ -1,6 +1,10 @@
 {
-  "today": "2026-12-31",
+  "today": "2027-01-01",
   "days": [
+    {
+      "date": "2027-01-01",
+      "headline": "US Stocks and Treasuries Fall as Oil Surges on Final Trading Day of 2026 – US Market Wrap"
+    },
     {
       "date": "2026-12-31",
       "headline": "Stocks Fall as Tech Weakens and Fed Signals More Rate Hikes – US Market Wrap"
